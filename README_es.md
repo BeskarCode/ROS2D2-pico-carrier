@@ -90,6 +90,16 @@ I2C (PCF8574, MCP23017…) da GPIO de sobra si hacen falta.
 No conectes en QWIIC/EXP otros repetidores ni aceleradores I2C (PCA9515/9517, LTC4311…): el lado
 B de U1 no puede compartir bus con ellos.
 
+## Descarga de responsabilidad
+
+Esto es un proyecto de aficionados, que se comparte tal cual y sin garantía de ningún tipo. La placa
+funciona en nuestro R2, pero no podemos prometer que funcione en el tuyo. Si la encargas, la montas o
+la usas, es bajo tu responsabilidad: no nos hacemos responsables de fallos de funcionamiento, errores
+de fabricación o montaje, pedidos equivocados, dinero gastado, ni daños a tu droide, a tus equipos, a
+otros bienes o a personas. Revisa los ficheros, las piezas y la vista previa del montaje antes de
+pagar, y la polaridad y las tensiones antes de darle corriente. No es un dispositivo de seguridad: no
+confíes solo en ella para parar un robot cerca de personas. Se aplica la [licencia MIT](LICENSE).
+
 ## Pedirla
 
 > **Probada y funcionando** (noviembre de 2026): las placas que nos montó JLCPCB leen los VL53L0X y

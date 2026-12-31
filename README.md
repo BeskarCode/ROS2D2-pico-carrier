@@ -87,6 +87,15 @@ addresses 0x29 (VL53L0X) or 0x3C (display), and keep cables short (< 50 cm). An 
 (PCF8574, MCP23017…) gives plenty of GPIOs if needed. Do not connect other I2C repeaters or
 accelerators (PCA9515/9517, LTC4311…) on QWIIC/EXP: U1's B side cannot share a bus with them.
 
+## Disclaimer
+
+This is a hobby project, shared as is and with no warranty of any kind. The board works in our R2, but
+we cannot promise it will in yours. If you order it, build it or use it, you do so at your own risk: we
+are not liable for faults, manufacturing or assembly errors, wrong orders, money spent, or damage to
+your droid, your equipment, other property or people. Check the files, the parts and the assembly
+preview before paying, and the polarity and voltages before powering it. It is not a safety device: do
+not rely on it alone to stop a robot near people. The [MIT license](LICENSE) applies.
+
 ## Ordering it
 
 > **Tested and working** (November 2026): the boards JLCPCB assembled for us read the VL53L0X and
