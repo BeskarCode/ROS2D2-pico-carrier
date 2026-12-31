@@ -92,8 +92,9 @@ B de U1 no puede compartir bus con ellos.
 
 ## Descarga de responsabilidad
 
-Esto es un proyecto de aficionados, que se comparte tal cual y sin garantía de ningún tipo. La placa
-funciona en nuestro R2, pero no podemos prometer que funcione en el tuyo. Si la encargas, la montas o
+Estas placas las hemos fabricado y montado en JLCPCB, y funcionan. Hasta ahí podemos decir: el paquete
+de PCBWay no lo hemos encargado, y no podemos prometer que la tuya funcione. Esto es un proyecto de
+aficionados, que se comparte tal cual y sin garantía de ningún tipo. Si la encargas, la montas o
 la usas, es bajo tu responsabilidad: no nos hacemos responsables de fallos de funcionamiento, errores
 de fabricación o montaje, pedidos equivocados, dinero gastado, ni daños a tu droide, a tus equipos, a
 otros bienes o a personas. Revisa los ficheros, las piezas y la vista previa del montaje antes de

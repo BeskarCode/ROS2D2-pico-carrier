@@ -89,8 +89,9 @@ accelerators (PCA9515/9517, LTC4311…) on QWIIC/EXP: U1's B side cannot share a
 
 ## Disclaimer
 
-This is a hobby project, shared as is and with no warranty of any kind. The board works in our R2, but
-we cannot promise it will in yours. If you order it, build it or use it, you do so at your own risk: we
+We had these boards made and assembled by JLCPCB, and they work. That is all we can say: we have not
+ordered the PCBWay package, and we cannot promise that yours will work. This is a hobby project, shared
+as is and with no warranty of any kind. If you order it, build it or use it, you do so at your own risk: we
 are not liable for faults, manufacturing or assembly errors, wrong orders, money spent, or damage to
 your droid, your equipment, other property or people. Check the files, the parts and the assembly
 preview before paying, and the polarity and voltages before powering it. It is not a safety device: do
